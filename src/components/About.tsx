@@ -48,7 +48,7 @@ export const About = () => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const id = window.setInterval(() => {
       setActive((index) => (index + 1) % chapters.length);
-    }, 10_000);
+    }, 5_000);
     return () => window.clearInterval(id);
   }, []);
 
