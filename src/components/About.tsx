@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const chapters = [
@@ -43,6 +43,14 @@ const ticker = [
 export const About = () => {
   const [active, setActive] = useState(0);
   const chapter = chapters[active];
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const id = window.setInterval(() => {
+      setActive((index) => (index + 1) % chapters.length);
+    }, 10_000);
+    return () => window.clearInterval(id);
+  }, []);
 
   return (
     <section id="about" className="relative w-full py-16 md:py-24 overflow-hidden">
