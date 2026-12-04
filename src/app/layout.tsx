@@ -5,6 +5,7 @@ import "./globals.css";
 import { Providers } from "@/components/Providers";
 import {
   contactEmail,
+  contactInstagram,
   contactPhoneRaw,
   showroomAddressShort,
   siteDescription,
@@ -109,6 +110,7 @@ export default function RootLayout({
     logo: new URL(siteLogo, siteUrl).toString(),
     description: siteDescription,
     email: contactEmail,
+    sameAs: [contactInstagram],
   };
 
   const websiteJsonLd = {

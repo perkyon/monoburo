@@ -13,12 +13,12 @@ export const contactEmail = "hello@monoburo.ru";
 export const contactPhone = "+7 (918) 136-55-58";
 export const contactPhoneRaw = "+7-918-136-55-58";
 export const contactPhoneTel = "+79181365558";
-export const designerCommission = "20%";
 export const contactWhatsApp = "79181365558";
 export const contactWhatsAppDisplay = "+7 (918) 136-55-58";
 /** Диалог с пользователем Telegram */
 export const contactTelegram = "https://t.me/RusRus0808";
 export const contactTelegramHandle = "@RusRus0808";
+export const contactInstagram = "https://www.instagram.com/monoburo.dsgn";
 /** Шоурум — Галерея Фестиваль */
 export const showroomAddress = "г. Краснодар, Дальний проезд, 11к1, этаж 2";
 export const showroomAddressShort = "Дальний проезд, 11к1, этаж 2";

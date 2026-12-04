@@ -1,6 +1,5 @@
 import { CategoryLanding } from "@/components/CategoryLanding";
 import { getPublicProjectsByIds } from "@/data/projects";
-import { designerCommission } from "@/utils/site";
 import { landingMetadata, serviceJsonLd } from "@/utils/seo";
 
 const title = "Мебель по дизайн-проекту — производство в Краснодаре";
@@ -23,7 +22,7 @@ export default function MebelPoDizaynProektuPage() {
       lead="Присылаете проект или чертежи — считаем, деталируем и делаем в своём цехе. Вы остаётесь автором интерьера, мы берём производство: раскрой, фурнитура, сборка, монтаж. Для дизайнеров и для заказчиков с готовым проектом."
       facts={[
         { value: "1–2", label: "дня на смету по проекту" },
-        { value: designerCommission, label: "агентских — если вы дизайнер" },
+        { value: "0 ₽", label: "доплата за деталировку" },
         { value: "1Л", label: "Калинина — открытый цех" },
       ]}
       offerTitle="Как заводим проект"

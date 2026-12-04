@@ -4,6 +4,7 @@ export type Goal =
   | "request_open"
   | "contact_telegram"
   | "contact_whatsapp"
+  | "contact_instagram"
   | "contact_email"
   | "contact_phone";
 

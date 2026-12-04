@@ -9,6 +9,7 @@ import {
   contactEmail,
   contactPhone,
   contactPhoneTel,
+  contactInstagram,
   contactTelegram,
   contactWhatsApp,
   showroomAddressShort,
@@ -44,6 +45,7 @@ const columns: { title: string; items: FooterLink[] }[] = [
     items: [
       { label: "Telegram", href: contactTelegram, goal: "contact_telegram" },
       { label: "WhatsApp", href: `https://wa.me/${contactWhatsApp}`, goal: "contact_whatsapp" },
+      { label: "Instagram", href: contactInstagram, goal: "contact_instagram" },
       { label: contactEmail, href: `mailto:${contactEmail}`, goal: "contact_email" },
     ],
   },

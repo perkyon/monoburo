@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { RequestButton } from "@/components/RequestButton";
 import { hasUpcomingBreakfast } from "@/data/events";
-import { designerCommission } from "@/utils/site";
-
 const perks = [
   {
     title: "Образцы в шоуруме",
@@ -40,24 +38,14 @@ export const Designers = ({ asPage = false }: { asPage?: boolean }) => {
           <p className="font-unbounded text-[11px] uppercase tracking-[0.22em] text-white/40 md:text-[12px]">
             Дизайнерам
           </p>
-          <div className="mt-3 grid grid-cols-1 gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end md:gap-16">
-            <div>
-              <Title className="max-w-[18ch] font-unbounded text-[32px] font-medium leading-[1.05] tracking-[-0.03em] md:text-[52px]">
-                Производим мебель по&nbsp;вашим чертежам
-              </Title>
-              <p className="mt-5 max-w-[44ch] font-manrope text-[15px] leading-relaxed text-white/55 md:text-[17px]">
-                Цех для дизайнеров интерьера в Краснодаре. Вы остаётесь автором проекта — мы считаем,
-                деталируем и делаем мебель по вашим чертежам в своём производстве, потом монтируем.
-              </p>
-            </div>
-            <div className="md:text-right">
-              <p className="font-unbounded text-[72px] font-medium leading-none tracking-[-0.05em] md:text-[112px]">
-                {designerCommission}
-              </p>
-              <p className="mt-3 font-manrope text-[14px] leading-snug text-white/55 md:ml-auto md:max-w-[24ch]">
-                агентское вознаграждение с каждого приведённого заказа
-              </p>
-            </div>
+          <div className="mt-3 max-w-[44rem]">
+            <Title className="max-w-[18ch] font-unbounded text-[32px] font-medium leading-[1.05] tracking-[-0.03em] md:text-[52px]">
+              Производим мебель по&nbsp;вашим чертежам
+            </Title>
+            <p className="mt-5 max-w-[44ch] font-manrope text-[15px] leading-relaxed text-white/55 md:text-[17px]">
+              Цех для дизайнеров интерьера в Краснодаре. Вы остаётесь автором проекта — мы считаем,
+              деталируем и делаем мебель по вашим чертежам в своём производстве, потом монтируем.
+            </p>
           </div>
 
           <div className="mt-12 grid grid-cols-1 border-t border-white/12 md:mt-16 md:grid-cols-2">
